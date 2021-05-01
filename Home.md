@@ -6,7 +6,7 @@
 0. Home
 
 1. 서비스
-> * 소개
+> * [소개](https://github.com/22000612SuhyunRim/13Rim_MiniProject/wiki/%EC%86%8C%EA%B0%9C)
 
 2. 협업
 > * 역할분담
