@@ -1,4 +1,4 @@
-# 디저트 자판기
+# **Cafe 디저트 자판기** 🎰
 ![](https://cdn.pixabay.com/photo/2016/03/24/11/48/ishigaki-island-1276561_1280.jpg)
 
 # 목차
